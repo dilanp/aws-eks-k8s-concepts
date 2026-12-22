@@ -1,6 +1,8 @@
 # Kubernetes Pods using Catalog Microservice
 Let's deploy a **Single Pod** for the **Catalog Microservice** from the AWS Retail Store Sample App.
 
+If there are no EKS clusters available for you to follow then you must first deploy one to get started. Please follow the instructions in the `README.md` file at the root directory of this repository to get one deployed onto your AWS account.
+
 ## Review the Pod Manifest
 **02-Pods/catalog_pod.yaml**
 ```yaml
@@ -172,3 +174,5 @@ kubectl delete -f catalog_pod.yaml
 ```
 pod "catalog-pod" deleted from default namespace
 ```
+
+You may now destroy your EKS cluster to save could costs. Please use scripts and instructions in the `README.md` file at the root directory of this repository to destroy your EKS cluster.
