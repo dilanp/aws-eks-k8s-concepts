@@ -1,6 +1,8 @@
 # Kubernetes Deployments using Catalog Microservice
 Let's create a Kubernetes Deployment for the Catalog microservice. We'll explore how Deployments manage Pods using ReplicaSets, perform rolling updates for zero downtime, and how to scale the application up and down with simple commands.
 
+If there are no EKS clusters available for you to follow this guide then, you must first deploy one to get started. Please follow the instructions in the `README.md` file at the root directory of this repository to get one deployed onto your AWS account.
+
 ## Why Deployments?
 * Ensures the desired number of Pods are always running
 * Automatically replaces unhealthy Pods via its ReplicaSet

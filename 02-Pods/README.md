@@ -1,7 +1,7 @@
 # Kubernetes Pods using Catalog Microservice
 Let's deploy a **Single Pod** for the **Catalog Microservice** from the AWS Retail Store Sample App.
 
-If there are no EKS clusters available for you to follow then you must first deploy one to get started. Please follow the instructions in the `README.md` file at the root directory of this repository to get one deployed onto your AWS account.
+If there are no EKS clusters available for you to follow this guide then, you must first deploy one to get started. Please follow the instructions in the `README.md` file at the root directory of this repository to get one deployed onto your AWS account.
 
 ## Review the Pod Manifest
 **02-Pods/catalog_pod.yaml**
