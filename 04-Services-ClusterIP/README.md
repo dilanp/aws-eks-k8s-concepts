@@ -178,7 +178,7 @@ Address 1: 172.20.0.10 kube-dns.kube-system.svc.cluster.local
 Name:      catalog-service
 Address 1: 172.20.50.61 catalog-service.default.svc.cluster.local
 ```
-So, the DNS record of any Kubernetes service would be: **`<service-name>.default.svc.cluster.local`**
+So, the DNS record of any Kubernetes service would be: **`<service-name>.<namespace>.svc.cluster.local`**
 
 Again, exit the pod shell by typing `exit`.
 ```bash
