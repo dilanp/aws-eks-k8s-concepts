@@ -21,6 +21,7 @@ terraform destroy -auto-approve
 echo
 echo "🧹 Cleaning up local Terraform cache..."
 rm -rf .terraform .terraform.lock.hcl
+cd ../../
 
 echo
 echo "✅ EKS Cluster and VPC destroyed and cleaned up successfully!"

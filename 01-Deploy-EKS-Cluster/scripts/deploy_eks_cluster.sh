@@ -19,6 +19,7 @@ terraform init
 terraform validate
 terraform plan -out tfplan.plan
 terraform apply -auto-approve tfplan.plan
+cd ../../
 
 echo
 echo "✅ EKS Cluster and VPC creation completed successfully!"

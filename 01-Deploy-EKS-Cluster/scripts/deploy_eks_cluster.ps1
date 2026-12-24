@@ -17,6 +17,7 @@ terraform init
 terraform validate
 terraform plan -out tfplan.plan
 terraform apply -auto-approve tfplan.plan
+cd ..\..\
 
 WRITE-HOST "" -ForegroundColor Green
 WRITE-HOST "✅ EKS Cluster and VPC creation completed successfully!" -ForegroundColor Green

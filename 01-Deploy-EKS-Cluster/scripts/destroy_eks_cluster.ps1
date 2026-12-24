@@ -23,6 +23,7 @@ WRITE-HOST "🧹 Cleaning up local Terraform cache..." -ForegroundColor Green
 rm .terraform  -r -fo
 rm .terraform.lock.hcl
 rm *.plan
+cd ..\..\
 
 WRITE-HOST
 WRITE-HOST "✅ EKS Cluster and VPC destroyed and cleaned up successfully!" -ForegroundColor Green
